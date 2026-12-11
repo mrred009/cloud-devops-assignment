@@ -1,0 +1,21 @@
+---
+- name: Configure Slave1 with Java and Python
+  hosts: Slave1
+  become: true
+  roles:
+    - Java
+    - Python
+
+- name: Configure Slave2 with Java and MySQL
+  hosts: Slave2
+  become: true
+  roles:
+    - Java
+    - MySQL
+
+- name: Configure Slave3 with MySQL and Python
+  hosts: Slave3
+  become: true
+  roles:
+    - MySQL
+    - Python

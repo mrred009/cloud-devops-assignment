@@ -1,0 +1,14 @@
+---
+- name: Install MySQL Server
+  ansible.builtin.apt:
+    name: mysql-server
+    state: present
+    update_cache: true
+    cache_valid_time: 3600
+    lock_timeout: 300
+
+- name: Start MySQL and enable it at boot
+  ansible.builtin.service:
+    name: mysql
+    state: started
+    enabled: true

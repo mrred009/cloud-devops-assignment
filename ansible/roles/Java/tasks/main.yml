@@ -1,0 +1,8 @@
+---
+- name: Install Java
+  ansible.builtin.apt:
+    name: default-jdk
+    state: present
+    update_cache: true
+    cache_valid_time: 3600
+    lock_timeout: 300
